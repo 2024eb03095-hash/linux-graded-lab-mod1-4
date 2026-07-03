@@ -1,0 +1,18 @@
+=====================================================================
+LAB REPORT: QUESTION 1 - LINUX ENVIRONMENT VERIFICATION
+=====================================================================
+
+1. Command: whoami; groups
+   Observation: This command verified that my active account username is 'flamesuser' and listed my security groups. Being in the 'sudo' group confirms I have administrative privileges on this system.
+
+2. Command: echo $SHELL
+   Observation: This command identifies the active shell interface used to interpret commands in this terminal window.
+
+3. Command: pwd
+   Observation: This command prints the absolute path of the current workspace, showing that my working environment is rooted inside my user's home directory.
+
+4. Command: ls -la
+   Observation: This command outputs a long-form detailed list of all system files, including hidden configuration scripts, along with their precise file permission structures.
+
+5. Command: ping -c 4 google.com
+   Observation: This command transmits four ICMP echo request packets to verify network connectivity, proving that my Linux virtual environment can reach external web servers.

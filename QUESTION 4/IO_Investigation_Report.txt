@@ -1,0 +1,19 @@
+=====================================================================
+LAB REPORT: QUESTION 4 - FILE ACCESS AND I/O INVESTIGATION
+=====================================================================
+
+1. Command: lsof | head -n 15
+   Observation: This command lists active files opened by system processes, demonstrating how the Linux kernel references active system resources using file descriptive indexes.
+
+2. Command: ulimit -n
+   Output: 10240
+   Observation: This command displays the maximum ceiling limit of open file descriptors (10,240) a single process can hold concurrently to safeguard system resources from bleeding out.
+
+3. Command: ls -la /sys/class/ > success.txt 2> error.txt
+   Observation: This implements standard stream redirection. Standard output is cleanly funneled into 'success.txt', while any operational errors are isolated and routed into 'error.txt'.
+
+4. Command: cat success.txt
+   Observation: Running this prints out the populated directory contents of /sys/class/ that were captured silently by the output redirection character.
+
+5. Command: cat error.txt
+   Observation: This outputs completely blank text because the prior extraction command executed perfectly without returning any runtime errors.

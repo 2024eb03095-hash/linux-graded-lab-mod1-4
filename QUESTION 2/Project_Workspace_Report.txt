@@ -1,0 +1,18 @@
+=====================================================================
+LAB REPORT: QUESTION 2 - SECURE PROJECT WORKSPACE SETUP
+=====================================================================
+
+1. Command: umask
+   Observation: This command displays the user's default file creation mask. It dictates the base security permissions automatically stripped from newly created files and directories.
+
+2. Command: mkdir project_secure
+   Observation: This command creates a new directory named 'project_secure' to serve as our project team's joint storage space.
+
+3. Command: ls -ld project_secure (Before modification)
+   Observation: This command lists the default permissions initially assigned to the directory by the system's umask, which typically allows group or public read access.
+
+4. Command: chmod 700 project_secure
+   Observation: This command restricts permissions so that only the owner has read, write, and execute capabilities (rwx------). Everyone else on the system is locked out.
+
+5. Command: ls -ld project_secure (After modification)
+   Observation: This command confirms that the directory permissions were successfully modified to 'drwx------', securing the project data from unauthorized local users.

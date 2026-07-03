@@ -1,0 +1,8 @@
+=====================================================================
+LAB REPORT: QUESTION 5 - STORAGE HEALTH ASSESSMENT
+=====================================================================
+
+1. Storage Devices (lsblk): Verified all active hardware block partitions.
+2. Mounted File Systems (df -h): Checked available disk capacity across system endpoints.
+3. Inode Utilization (df -i): Monitored structural index file tables to ensure data integrity.
+4. Recommendations: Implement log rotation scripts to safeguard long-term storage space.

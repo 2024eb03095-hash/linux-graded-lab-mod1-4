@@ -1,0 +1,24 @@
+=====================================================================
+LAB REPORT: QUESTION 3 - FILE SYSTEM AND LINK ANALYSIS
+=====================================================================
+
+1. Command: echo "Project Data" > original.txt
+   Observation: This command generates a base text file named 'original.txt' populated with placeholder text to serve as our data source.
+
+2. Command: ln original.txt hardlink.txt
+   Observation: This command establishes a hard link, which acts as a direct secondary pointer to the raw underlying data on the storage drive.
+
+3. Command: ln -s original.txt softlink.txt
+   Observation: This command builds a symbolic (soft) link, acting purely as a shortcut pointing to the text filename 'original.txt' rather than its data block.
+
+4. Command: ls -li original.txt hardlink.txt softlink.txt
+   Observation: This command prints out file metadata including inode numbers. The original file and the hard link share the identical inode number, while the soft link has its own distinct inode number.
+
+5. Command: rm original.txt
+   Observation: This command removes the baseline file from the directory tracking list.
+
+6. Command: cat hardlink.txt
+   Observation: The hard link successfully outputs the text data because the file data remains intact on disk as long as at least one hard link points to it.
+
+7. Command: cat softlink.txt
+   Observation: The soft link fails with a 'No such file or directory' error because its target path was destroyed, rendering it a broken or 'orphaned' link.
